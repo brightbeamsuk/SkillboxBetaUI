@@ -1,0 +1,69 @@
+#base route url
+
+VUE_APP_API_URL=http://localhost:3000/v1/
+VUE_APP_PROJECT_NAME=Skill Box
+VUE_APP_PAGE_TITLE=Skill Box
+VUE_APP_GOOGLE_MAP_API_KEY=
+VUE_APP_FAVICON_URL=https://academy-assets-prod.s3.eu-west-1.amazonaws.com/favicon.ico
+VUE_APP_SLOGAN=a family of learning
+
+#authentiction routes
+
+VUE_APP_USER_LOGIN=auth/login
+VUE_APP_JWT_TOKEN_Generate=auth/generate/jwt
+VUE_APP_USER=users
+VUE_APP_AUTH_FORGOT_PASSWORD=auth/forgot_password
+VUE_APP_AUTH_CHANGE_PASSWORD=auth/change-password
+
+VUE_APP_USER_CATEGORY=course_category
+VUE_APP_USER_COURSE=course
+VUE_APP_USER_COURSE_OUTCOME=courseoutcome
+VUE_APP_USER_CHAPTER=chapters
+VUE_APP_USER_CHAPTER_READ=chapters_read
+VUE_APP_USER_QUIZ=quiz
+VUE_APP_QUIZ_QUESTION=question
+VUE_APP_QUIZ_ATTEMPT_LOG=quiz_attempt_log
+VUE_APP_PROFILE_TYPE=profile_type
+VUE_APP_PROFILE=profile
+VUE_APP_COURSE_ENROLL=course_enroll
+VUE_APP_CLIENT_USER=client_users
+VUE_APP_GROUP=group
+VUE_APP_GROUP_COURSE=group_course
+VUE_APP_CANDIDATE_GROUP=candidate_group
+VUE_APP_GROUP_CANDIDATES=group_candidates
+VUE_APP_ADDRESS=address
+VUE_APP_PLANS=plans
+VUE_APP_PLAN_DETAILS=plan_details
+VUE_APP_CLIENT_PLAN_DETAILS=client_plan_details
+VUE_APP_SUPPORT_TICKET=support_ticket
+VUE_APP_PAYMENT_GATEWAY_SETTINGS=payment_gateway_settings
+VUE_APP_SUBSCRIPTION=subscription
+VUE_APP_CERTFICATE=certificate
+VUE_APP_EMAIL_TEMPLATE=emailtemplates
+VUE_APP_APP_SETTINGS=appsettings
+
+
+VUE_APP_FILE_UPLOAD=upload
+VUE_APP_CSV_FILE_UPLOAD=profile/client/upload-candidates
+
+#Email
+VUE_APP_FROM_EMAIL=
+VUE_APP_FROM_NAME=
+
+#Amason S3 config
+
+VUE_APP_AWS_REGION=eu-west-1
+VUE_APP_AWS_ACCESS_KEY_ID=
+VUE_APP_AWS_SECRET_ACCESS_KEY=
+VUE_APP_AWS_S3_BUCKET=
+
+#Stripe config
+VUE_APP_STRIPE_PUBLISHABLE_KEY=
+VUE_APP_STRIPE_ACCOUNT=
+VUE_APP_API_VERSION=2020-08-27
+VUE_APP_LOCALE=auto
+VUE_APP_STRIPE_CLIENT_ID=
+
+
+#Editor
+VUE_APP_EDITOR_API_KEY=
